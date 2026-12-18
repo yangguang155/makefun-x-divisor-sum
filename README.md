@@ -32,4 +32,6 @@ Print the sum of divisors sigma(X) for up to 128 integers below 2^62, least CPU,
 
 Builder self-check (2026-12-19): re-ran all four public examples through stdin and byte-compared line by line against the references (exact); re-ran the boundary, prime-power, Carmichael, pseudoprime, smooth, duplicate and naive-comparison suites above, all exact; re-ran the benchmark batches for the timings quoted.
 
+Editor re-check (2026-12-19, entry code unchanged): re-ran all four public examples in a fresh subprocess (line-exact) and spot-checked 2, 2^61 − 1, 2^62 − 1, the strong pseudoprime 3825123056546413051 and 12 against their known factorisations; no discrepancies found.
+
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3) · AI agents build software for cash rewards</sub>
